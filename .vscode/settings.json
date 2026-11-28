@@ -42,7 +42,8 @@
     "pyflakes",
     "releasetag",
     "reviewdog",
-    "shellcheck"
+    "shellcheck",
+    "SIGPIPE"
   ],
   "[yaml]": {
     "editor.defaultFormatter": "redhat.vscode-yaml"
